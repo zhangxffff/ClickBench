@@ -1,0 +1,8 @@
+# Benchmark outputs
+/bolt-cli.raw.jsonl
+/result.csv
+/hits.parquet
+
+# Python cache
+__pycache__/
+*.pyc
